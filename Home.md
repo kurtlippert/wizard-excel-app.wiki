@@ -1,5 +1,3 @@
-Welcome to the bv-onboarding-poc wiki!
-
 ### General Notes
 
 **To Install Node & NPM on Windows**  
@@ -31,6 +29,13 @@ The symlink variable allows you to run different versions of node without having
 3. `git remote add origin <url_git_repo>`
 4. `git pull origin master -s recursive -X ours --allow-unrelated-histories`
 5. `git push --set-upstream origin master`
+
+**Git Merge Branch**  
+
+1. `git checkout master`
+2. `git pull origin master`
+3. `git merge test`
+4. `git push origin master`
 
 ### Helpful 'Getting Started' Guides
 
