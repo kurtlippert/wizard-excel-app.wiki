@@ -22,20 +22,17 @@ The symlink variable allows you to run different versions of node without having
 2. `npm show npm@* version` scroll down to find latest version
 3. `npm-windows-upgrade` Select your version
 
-**Git Push From Init**  
-
-1. Initialize empty git repo
-2. Setup repo on GitHub
-3. `git remote add origin <url_git_repo>`
-4. `git pull origin master -s recursive -X ours --allow-unrelated-histories`
-5. `git push --set-upstream origin master`
-
 **Git Merge Branch**  
 
 1. `git checkout master`
 2. `git pull origin master`
 3. `git merge test`
 4. `git push origin master`
+
+**Git Set Remote URL**  
+
+Add: `git remote add origin https://USERNAME@bitbucket.org/USERNAME/REPOSITORYNAME.git`  
+Set: `git remote set-url origin <new_url>`  
 
 ### Helpful 'Getting Started' Guides
 
