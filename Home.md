@@ -40,4 +40,5 @@ Set: `git remote set-url origin <new_url>`
 
 ### Other Resources
 
-[Learning Rollup](https://code.lengstorf.com/learn-rollup-js/)
+[Learning Rollup](https://code.lengstorf.com/learn-rollup-js/)  
+[Reactive Programming Case](https://www.youtube.com/watch?v=XRYN2xt11Ek)
